@@ -1,8 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VolumeBoost privacy policy</title><style>body{max-width:720px;margin:0 auto;padding:24px 16px;font:16px/1.6 system-ui,sans-serif;color:#1c2330;background:#fff}@media(prefers-color-scheme:dark){body{background:#161b22;color:#e6e9f0}a{color:#7aa7ff}}h1,h2{line-height:1.25}code{background:rgba(127,127,127,.18);padding:1px 4px;border-radius:4px}</style></head><body><h1>VolumeBoost - Privacy Policy</h1>
-<p>Last updated: 2026-10-24</p>
+<p>Last updated: 2026-12-13</p>
 <p>VolumeBoost is a Chrome extension that makes the sound of the current tab louder or quieter.</p>
 <h2>What VolumeBoost does with your pages</h2>
 <p>When you click the toolbar icon or press a shortcut, VolumeBoost adds a volume control to the audio and video players of the tab you are on. It does not read, record, copy or send the audio, the page text, or anything you type.</p>
+<h2>Boost the whole tab (optional)</h2>
+<p>If you tick "Boost the whole tab", Chrome asks for the optional "tabCapture" permission. If you allow it, VolumeBoost captures the sound (never the picture) of that one tab and plays it straight back at the level you chose, from a hidden page inside the extension. The sound only passes through a volume control and a limiter: it is not recorded, saved or sent anywhere. The capture stops when you untick the box or close the tab. While it is on, Chrome shows its own icon on the tab.</p>
 <h2>What is stored, and where</h2>
 <p>Only in your own browser (chrome.storage.local):</p>
 <ul>
@@ -14,7 +16,7 @@
 </li>
 <li>
 <p>if you tick "Remember level for this site": the site name (for example example.com) and a percentage, for up to 200 sites.
-The current level of a tab lives in that tab's page memory and is gone when the page is reloaded or closed. You can delete everything by removing the extension.</p>
+The current level of a tab lives in that tab's page memory (or, with "Boost the whole tab", in the hidden page's memory) and is gone when the page is reloaded or closed (with "Boost the whole tab": when the tab is closed or the box is unticked). You can delete everything by removing the extension.</p>
 </li>
 </ul>
 <h2>Tabs playing sound (optional)</h2>
@@ -30,7 +32,7 @@ The current level of a tab lives in that tab's page memory and is gone when the 
 <h2>What we do not do</h2>
 <p>We do not sell or share data, use it for advertising or credit decisions, or transfer it to anyone. VolumeBoost does not load or run remote code.</p>
 <h2>Permissions</h2>
-<p><code>activeTab</code> (act on the tab you chose, only when you click or press a shortcut), <code>scripting</code> (add the bundled volume control to that tab), <code>storage</code> (your settings). Optional, only if you press the matching buttons: <code>tabs</code> (tab titles and sites for the list) and access to individual sites you choose (to change the volume of those tabs). No access to all websites is requested at install.</p>
+<p><code>activeTab</code> (act on the tab you chose, only when you click or press a shortcut), <code>scripting</code> (add the bundled volume control to that tab), <code>storage</code> (your settings), <code>offscreen</code> (the hidden page that plays captured sound back; used only with "Boost the whole tab"). Optional, only if you press the matching buttons: <code>tabs</code> (tab titles and sites for the list), <code>tabCapture</code> (the sound of the one tab you tick "Boost the whole tab" on) and access to individual sites you choose (to change the volume of those tabs). No access to all websites is requested at install.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the date above changes and the new text is published at the same address.</p>
 <h2>Contact</h2>
